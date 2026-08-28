@@ -1,0 +1,2936 @@
+{
+  "CB-1000": {
+    "order_id_on_record": "ORD-10000",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1000",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1000",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1000",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1000",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1000"
+    }
+  },
+  "CB-1001": {
+    "order_id_on_record": "ORD-10001",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1001",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1001",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1001"
+    }
+  },
+  "CB-1002": {
+    "order_id_on_record": "ORD-10002",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1002",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1002",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1002",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1002",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1002"
+    }
+  },
+  "CB-1003": {
+    "order_id_on_record": "ORD-10003",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1003",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1003",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1003"
+    }
+  },
+  "CB-1004": {
+    "order_id_on_record": "ORD-10004",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1004",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1004",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1004",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1004"
+    }
+  },
+  "CB-1005": {
+    "order_id_on_record": "ORD-10005",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1005",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1005",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1005",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1005"
+    }
+  },
+  "CB-1006": {
+    "order_id_on_record": "ORD-10006",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1006",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1006",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1006"
+    }
+  },
+  "CB-1007": {
+    "order_id_on_record": "ORD-10007",
+    "available_evidence": [
+      "mandate_status"
+    ],
+    "evidence_payload": {
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1007"
+    }
+  },
+  "CB-1008": {
+    "order_id_on_record": "ORD-10008",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1008",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1008",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1008",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1008",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1008"
+    }
+  },
+  "CB-1009": {
+    "order_id_on_record": "ORD-10009",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1009",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1009",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1009",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1009"
+    }
+  },
+  "CB-1010": {
+    "order_id_on_record": "ORD-10010",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1010",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1010",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1010",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1010"
+    }
+  },
+  "CB-1011": {
+    "order_id_on_record": "ORD-10011",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1011",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1011"
+    }
+  },
+  "CB-1012": {
+    "order_id_on_record": "ORD-10012",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1012",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1012",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1012"
+    }
+  },
+  "CB-1013": {
+    "order_id_on_record": "ORD-10013",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1013",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1013",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1013"
+    }
+  },
+  "CB-1014": {
+    "order_id_on_record": "ORD-10014",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1014",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1014",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1014"
+    }
+  },
+  "CB-1015": {
+    "order_id_on_record": "ORD-10015",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1015",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1015",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1015",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1015",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1015"
+    }
+  },
+  "CB-1016": {
+    "order_id_on_record": "ORD-10016",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1016",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1016",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1016",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1016",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1016"
+    }
+  },
+  "CB-1017": {
+    "order_id_on_record": "ORD-10017",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1017",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1017",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1017"
+    }
+  },
+  "CB-1018": {
+    "order_id_on_record": "ORD-10018",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1018",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1018",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1018",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1018"
+    }
+  },
+  "CB-1019": {
+    "order_id_on_record": "ORD-10019",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1019",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1019",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1019",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1019"
+    }
+  },
+  "CB-1020": {
+    "order_id_on_record": "ORD-10020",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1020",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1020",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1020",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1020"
+    }
+  },
+  "CB-1021": {
+    "order_id_on_record": "ORD-10021",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1021",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1021",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1021"
+    }
+  },
+  "CB-1022": {
+    "order_id_on_record": "ORD-10022",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1022",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1022",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1022"
+    }
+  },
+  "CB-1023": {
+    "order_id_on_record": "ORD-10023",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1023",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1023"
+    }
+  },
+  "CB-1024": {
+    "order_id_on_record": "ORD-10024",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1024",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1024",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1024",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1024",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1024"
+    }
+  },
+  "CB-1025": {
+    "order_id_on_record": "ORD-10025",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1025",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1025",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1025",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1025"
+    }
+  },
+  "CB-1026": {
+    "order_id_on_record": "ORD-10026",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1026",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1026",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1026"
+    }
+  },
+  "CB-1027": {
+    "order_id_on_record": "ORD-10027",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1027",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1027",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1027"
+    }
+  },
+  "CB-1028": {
+    "order_id_on_record": "ORD-10028",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1028",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1028",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1028",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1028"
+    }
+  },
+  "CB-1029": {
+    "order_id_on_record": "ORD-10029",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1029",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1029",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1029"
+    }
+  },
+  "CB-1030": {
+    "order_id_on_record": "ORD-10030",
+    "available_evidence": [
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1030"
+    }
+  },
+  "CB-1031": {
+    "order_id_on_record": "ORD-10031",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1031",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1031",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1031"
+    }
+  },
+  "CB-1032": {
+    "order_id_on_record": "ORD-10032",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1032",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1032",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1032"
+    }
+  },
+  "CB-1033": {
+    "order_id_on_record": "ORD-10033",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1033",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1033",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1033",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1033"
+    }
+  },
+  "CB-1034": {
+    "order_id_on_record": "ORD-10034",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1034",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1034",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1034",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1034"
+    }
+  },
+  "CB-1035": {
+    "order_id_on_record": "ORD-10035",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1035",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1035",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1035"
+    }
+  },
+  "CB-1036": {
+    "order_id_on_record": "ORD-10036",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1036",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1036",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1036",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1036",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1036"
+    }
+  },
+  "CB-1037": {
+    "order_id_on_record": "ORD-X10037",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "return_policy_ack"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1037",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1037"
+    }
+  },
+  "CB-1038": {
+    "order_id_on_record": "ORD-10038",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1038",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1038",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1038",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1038"
+    }
+  },
+  "CB-1039": {
+    "order_id_on_record": "ORD-10039",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1039",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1039"
+    }
+  },
+  "CB-1040": {
+    "order_id_on_record": "ORD-10040",
+    "available_evidence": [
+      "transaction_ledger"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1040"
+    }
+  },
+  "CB-1041": {
+    "order_id_on_record": "ORD-10041",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1041",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1041",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1041"
+    }
+  },
+  "CB-1042": {
+    "order_id_on_record": "ORD-10042",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1042",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1042"
+    }
+  },
+  "CB-1043": {
+    "order_id_on_record": "ORD-10043",
+    "available_evidence": [
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1043"
+    }
+  },
+  "CB-1044": {
+    "order_id_on_record": "ORD-10044",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1044",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1044",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1044",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1044"
+    }
+  },
+  "CB-1045": {
+    "order_id_on_record": "ORD-10045",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1045",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1045",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1045",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1045",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1045"
+    }
+  },
+  "CB-1046": {
+    "order_id_on_record": "ORD-10046",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1046",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1046"
+    }
+  },
+  "CB-1047": {
+    "order_id_on_record": "ORD-10047",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1047",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1047",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1047",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1047",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1047"
+    }
+  },
+  "CB-1048": {
+    "order_id_on_record": "ORD-10048",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1048",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1048",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1048"
+    }
+  },
+  "CB-1049": {
+    "order_id_on_record": "ORD-10049",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1049",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1049",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1049",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1049"
+    }
+  },
+  "CB-1050": {
+    "order_id_on_record": "ORD-10050",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1050",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1050",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1050",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1050",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1050"
+    }
+  },
+  "CB-1051": {
+    "order_id_on_record": "ORD-10051",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1051",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1051"
+    }
+  },
+  "CB-1052": {
+    "order_id_on_record": "ORD-10052",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1052",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1052",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1052"
+    }
+  },
+  "CB-1053": {
+    "order_id_on_record": "ORD-10053",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1053",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1053",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1053",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1053",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1053"
+    }
+  },
+  "CB-1054": {
+    "order_id_on_record": "ORD-10054",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1054",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1054",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1054"
+    }
+  },
+  "CB-1055": {
+    "order_id_on_record": "ORD-X10055",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1055",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1055",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1055",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1055"
+    }
+  },
+  "CB-1056": {
+    "order_id_on_record": "ORD-10056",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1056",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1056"
+    }
+  },
+  "CB-1057": {
+    "order_id_on_record": "ORD-10057",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1057",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1057",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1057"
+    }
+  },
+  "CB-1058": {
+    "order_id_on_record": "ORD-10058",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1058",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1058"
+    }
+  },
+  "CB-1059": {
+    "order_id_on_record": "ORD-10059",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1059",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1059",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1059",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1059"
+    }
+  },
+  "CB-1060": {
+    "order_id_on_record": "ORD-10060",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1060",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1060",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1060",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1060"
+    }
+  },
+  "CB-1061": {
+    "order_id_on_record": "ORD-10061",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1061",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1061",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1061",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1061",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1061"
+    }
+  },
+  "CB-1062": {
+    "order_id_on_record": "ORD-10062",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1062",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1062",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1062",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1062"
+    }
+  },
+  "CB-1063": {
+    "order_id_on_record": "ORD-10063",
+    "available_evidence": [
+      "cancellation_request_log"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1063"
+    }
+  },
+  "CB-1064": {
+    "order_id_on_record": "ORD-10064",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1064",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1064",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1064"
+    }
+  },
+  "CB-1065": {
+    "order_id_on_record": "ORD-10065",
+    "available_evidence": [
+      "refund_processing_log",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1065",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1065"
+    }
+  },
+  "CB-1066": {
+    "order_id_on_record": "ORD-10066",
+    "available_evidence": [
+      "refund_processing_log"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1066"
+    }
+  },
+  "CB-1067": {
+    "order_id_on_record": "ORD-10067",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1067",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1067",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1067"
+    }
+  },
+  "CB-1068": {
+    "order_id_on_record": "ORD-10068",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1068",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1068",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1068"
+    }
+  },
+  "CB-1069": {
+    "order_id_on_record": "ORD-10069",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1069",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1069",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1069",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1069",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1069"
+    }
+  },
+  "CB-1070": {
+    "order_id_on_record": "ORD-10070",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1070",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1070",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1070",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1070"
+    }
+  },
+  "CB-1071": {
+    "order_id_on_record": "ORD-10071",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1071",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1071",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1071"
+    }
+  },
+  "CB-1072": {
+    "order_id_on_record": "ORD-10072",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1072",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1072",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1072",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1072"
+    }
+  },
+  "CB-1073": {
+    "order_id_on_record": "ORD-10073",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1073",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1073",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1073"
+    }
+  },
+  "CB-1074": {
+    "order_id_on_record": "ORD-10074",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1074",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1074",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1074",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1074",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1074"
+    }
+  },
+  "CB-1075": {
+    "order_id_on_record": "ORD-10075",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1075",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1075",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1075",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1075"
+    }
+  },
+  "CB-1076": {
+    "order_id_on_record": "ORD-10076",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1076",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1076",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1076",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1076"
+    }
+  },
+  "CB-1077": {
+    "order_id_on_record": "ORD-10077",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1077",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1077"
+    }
+  },
+  "CB-1078": {
+    "order_id_on_record": "ORD-10078",
+    "available_evidence": [
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1078",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1078",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1078"
+    }
+  },
+  "CB-1079": {
+    "order_id_on_record": "ORD-10079",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1079",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1079",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1079",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1079"
+    }
+  },
+  "CB-1080": {
+    "order_id_on_record": "ORD-10080",
+    "available_evidence": [
+      "transaction_ledger"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1080"
+    }
+  },
+  "CB-1081": {
+    "order_id_on_record": "ORD-10081",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1081",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1081",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1081",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1081"
+    }
+  },
+  "CB-1082": {
+    "order_id_on_record": "ORD-10082",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1082",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1082",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1082",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1082",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1082"
+    }
+  },
+  "CB-1083": {
+    "order_id_on_record": "ORD-10083",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1083",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1083",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1083"
+    }
+  },
+  "CB-1084": {
+    "order_id_on_record": "ORD-10084",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1084",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1084",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1084",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1084"
+    }
+  },
+  "CB-1085": {
+    "order_id_on_record": "ORD-10085",
+    "available_evidence": [
+      "courier_pod",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1085",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1085",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1085"
+    }
+  },
+  "CB-1086": {
+    "order_id_on_record": "ORD-10086",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1086",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1086",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1086",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1086",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1086"
+    }
+  },
+  "CB-1087": {
+    "order_id_on_record": "ORD-10087",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1087",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1087",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1087"
+    }
+  },
+  "CB-1088": {
+    "order_id_on_record": "ORD-10088",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1088",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1088",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1088"
+    }
+  },
+  "CB-1089": {
+    "order_id_on_record": "ORD-10089",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1089",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1089"
+    }
+  },
+  "CB-1090": {
+    "order_id_on_record": "ORD-10090",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1090",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1090",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1090"
+    }
+  },
+  "CB-1091": {
+    "order_id_on_record": "ORD-10091",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1091",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1091"
+    }
+  },
+  "CB-1092": {
+    "order_id_on_record": "ORD-10092",
+    "available_evidence": [
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1092"
+    }
+  },
+  "CB-1093": {
+    "order_id_on_record": "ORD-10093",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1093",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1093",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1093"
+    }
+  },
+  "CB-1094": {
+    "order_id_on_record": "ORD-10094",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1094",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1094",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1094"
+    }
+  },
+  "CB-1095": {
+    "order_id_on_record": "ORD-10095",
+    "available_evidence": [
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1095",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1095"
+    }
+  },
+  "CB-1096": {
+    "order_id_on_record": "ORD-10096",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1096",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1096",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1096"
+    }
+  },
+  "CB-1097": {
+    "order_id_on_record": "ORD-10097",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1097",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1097",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1097"
+    }
+  },
+  "CB-1098": {
+    "order_id_on_record": "ORD-10098",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1098",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1098",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1098"
+    }
+  },
+  "CB-1099": {
+    "order_id_on_record": "ORD-10099",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1099",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1099",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1099",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1099",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1099"
+    }
+  },
+  "CB-1100": {
+    "order_id_on_record": "ORD-10100",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1100",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1100"
+    }
+  },
+  "CB-1101": {
+    "order_id_on_record": "ORD-10101",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1101",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1101"
+    }
+  },
+  "CB-1102": {
+    "order_id_on_record": "ORD-X10102",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1102",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1102",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1102",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1102",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1102"
+    }
+  },
+  "CB-1103": {
+    "order_id_on_record": "ORD-10103",
+    "available_evidence": [
+      "cancellation_request_log"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1103"
+    }
+  },
+  "CB-1104": {
+    "order_id_on_record": "ORD-10104",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1104",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1104",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1104",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1104",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1104"
+    }
+  },
+  "CB-1105": {
+    "order_id_on_record": "ORD-10105",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1105",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1105",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1105"
+    }
+  },
+  "CB-1106": {
+    "order_id_on_record": "ORD-10106",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1106",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1106",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1106"
+    }
+  },
+  "CB-1107": {
+    "order_id_on_record": "ORD-10107",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1107",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1107"
+    }
+  },
+  "CB-1108": {
+    "order_id_on_record": "ORD-X10108",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1108",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1108",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1108"
+    }
+  },
+  "CB-1109": {
+    "order_id_on_record": "ORD-10109",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1109",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1109"
+    }
+  },
+  "CB-1110": {
+    "order_id_on_record": "ORD-10110",
+    "available_evidence": [
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1110"
+    }
+  },
+  "CB-1111": {
+    "order_id_on_record": "ORD-10111",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1111",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1111",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1111",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1111"
+    }
+  },
+  "CB-1112": {
+    "order_id_on_record": "ORD-10112",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1112",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1112",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1112"
+    }
+  },
+  "CB-1113": {
+    "order_id_on_record": "ORD-10113",
+    "available_evidence": [
+      "transaction_ledger"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1113"
+    }
+  },
+  "CB-1114": {
+    "order_id_on_record": "ORD-X10114",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1114",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1114"
+    }
+  },
+  "CB-1115": {
+    "order_id_on_record": "ORD-10115",
+    "available_evidence": [
+      "transaction_ledger"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1115"
+    }
+  },
+  "CB-1116": {
+    "order_id_on_record": "ORD-10116",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1116",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1116",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1116"
+    }
+  },
+  "CB-1117": {
+    "order_id_on_record": "ORD-10117",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1117",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1117",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1117",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1117",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1117"
+    }
+  },
+  "CB-1118": {
+    "order_id_on_record": "ORD-10118",
+    "available_evidence": [
+      "return_receipt"
+    ],
+    "evidence_payload": {
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1118"
+    }
+  },
+  "CB-1119": {
+    "order_id_on_record": "ORD-10119",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1119",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1119",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1119"
+    }
+  },
+  "CB-1120": {
+    "order_id_on_record": "ORD-10120",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1120",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1120",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1120",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1120",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1120"
+    }
+  },
+  "CB-1121": {
+    "order_id_on_record": "ORD-10121",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1121",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1121",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1121",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1121"
+    }
+  },
+  "CB-1122": {
+    "order_id_on_record": "ORD-10122",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1122",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1122"
+    }
+  },
+  "CB-1123": {
+    "order_id_on_record": "ORD-10123",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1123",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1123",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1123",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1123"
+    }
+  },
+  "CB-1124": {
+    "order_id_on_record": "ORD-10124",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1124",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1124",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1124",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1124"
+    }
+  },
+  "CB-1125": {
+    "order_id_on_record": "ORD-10125",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1125",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1125",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1125",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1125"
+    }
+  },
+  "CB-1126": {
+    "order_id_on_record": "ORD-10126",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1126",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1126",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1126",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1126"
+    }
+  },
+  "CB-1127": {
+    "order_id_on_record": "ORD-10127",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1127",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1127",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1127"
+    }
+  },
+  "CB-1128": {
+    "order_id_on_record": "ORD-10128",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1128",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1128",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1128"
+    }
+  },
+  "CB-1129": {
+    "order_id_on_record": "ORD-10129",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1129",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1129",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1129",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1129"
+    }
+  },
+  "CB-1130": {
+    "order_id_on_record": "ORD-10130",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1130",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1130",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1130"
+    }
+  },
+  "CB-1131": {
+    "order_id_on_record": "ORD-10131",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1131",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1131",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1131"
+    }
+  },
+  "CB-1132": {
+    "order_id_on_record": "ORD-10132",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1132",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1132",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1132"
+    }
+  },
+  "CB-1133": {
+    "order_id_on_record": "ORD-10133",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1133",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1133",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1133",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1133",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1133"
+    }
+  },
+  "CB-1134": {
+    "order_id_on_record": "ORD-10134",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1134",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1134",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1134"
+    }
+  },
+  "CB-1135": {
+    "order_id_on_record": "ORD-10135",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1135",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1135"
+    }
+  },
+  "CB-1136": {
+    "order_id_on_record": "ORD-10136",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1136",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1136"
+    }
+  },
+  "CB-1137": {
+    "order_id_on_record": "ORD-10137",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1137",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1137",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1137"
+    }
+  },
+  "CB-1138": {
+    "order_id_on_record": "ORD-10138",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1138",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1138"
+    }
+  },
+  "CB-1139": {
+    "order_id_on_record": "ORD-10139",
+    "available_evidence": [
+      "tracking_log",
+      "delivery_photo"
+    ],
+    "evidence_payload": {
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1139",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1139"
+    }
+  },
+  "CB-1140": {
+    "order_id_on_record": "ORD-10140",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1140",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1140"
+    }
+  },
+  "CB-1141": {
+    "order_id_on_record": "ORD-10141",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1141",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1141"
+    }
+  },
+  "CB-1142": {
+    "order_id_on_record": "ORD-10142",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1142",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1142",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1142",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1142"
+    }
+  },
+  "CB-1143": {
+    "order_id_on_record": "ORD-10143",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1143",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1143",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1143",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1143"
+    }
+  },
+  "CB-1144": {
+    "order_id_on_record": "ORD-10144",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1144",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1144",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1144",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1144"
+    }
+  },
+  "CB-1145": {
+    "order_id_on_record": "ORD-10145",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1145",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1145",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1145"
+    }
+  },
+  "CB-1146": {
+    "order_id_on_record": "ORD-10146",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1146",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1146"
+    }
+  },
+  "CB-1147": {
+    "order_id_on_record": "ORD-10147",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1147",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1147",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1147"
+    }
+  },
+  "CB-1148": {
+    "order_id_on_record": "ORD-10148",
+    "available_evidence": [
+      "transaction_ledger"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1148"
+    }
+  },
+  "CB-1149": {
+    "order_id_on_record": "ORD-10149",
+    "available_evidence": [
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1149",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1149",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1149"
+    }
+  },
+  "CB-1150": {
+    "order_id_on_record": "ORD-10150",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1150",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1150",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1150",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1150"
+    }
+  },
+  "CB-1151": {
+    "order_id_on_record": "ORD-10151",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1151",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1151",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1151",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1151"
+    }
+  },
+  "CB-1152": {
+    "order_id_on_record": "ORD-10152",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1152",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1152",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1152"
+    }
+  },
+  "CB-1153": {
+    "order_id_on_record": "ORD-10153",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1153",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1153",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1153",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1153"
+    }
+  },
+  "CB-1154": {
+    "order_id_on_record": "ORD-10154",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1154",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1154",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1154",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1154"
+    }
+  },
+  "CB-1155": {
+    "order_id_on_record": "ORD-10155",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1155",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1155"
+    }
+  },
+  "CB-1156": {
+    "order_id_on_record": "ORD-10156",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1156",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1156",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1156"
+    }
+  },
+  "CB-1157": {
+    "order_id_on_record": "ORD-10157",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1157",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1157",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1157",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1157"
+    }
+  },
+  "CB-1158": {
+    "order_id_on_record": "ORD-10158",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1158",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1158",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1158",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1158",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1158"
+    }
+  },
+  "CB-1159": {
+    "order_id_on_record": "ORD-10159",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1159",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1159",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1159"
+    }
+  },
+  "CB-1160": {
+    "order_id_on_record": "ORD-10160",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1160",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1160",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1160",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1160"
+    }
+  },
+  "CB-1161": {
+    "order_id_on_record": "ORD-10161",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1161",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1161",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1161"
+    }
+  },
+  "CB-1162": {
+    "order_id_on_record": "ORD-10162",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1162",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1162"
+    }
+  },
+  "CB-1163": {
+    "order_id_on_record": "ORD-10163",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1163",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1163",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1163",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1163"
+    }
+  },
+  "CB-1164": {
+    "order_id_on_record": "ORD-10164",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1164",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1164",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1164",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1164",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1164"
+    }
+  },
+  "CB-1165": {
+    "order_id_on_record": "ORD-10165",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1165",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1165",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1165",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1165"
+    }
+  },
+  "CB-1166": {
+    "order_id_on_record": "ORD-10166",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1166",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1166"
+    }
+  },
+  "CB-1167": {
+    "order_id_on_record": "ORD-10167",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1167",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1167"
+    }
+  },
+  "CB-1168": {
+    "order_id_on_record": "ORD-10168",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1168",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1168",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1168"
+    }
+  },
+  "CB-1169": {
+    "order_id_on_record": "ORD-10169",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1169",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1169",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1169"
+    }
+  },
+  "CB-1170": {
+    "order_id_on_record": "ORD-10170",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1170",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1170",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1170",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1170"
+    }
+  },
+  "CB-1171": {
+    "order_id_on_record": "ORD-10171",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1171",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1171",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1171",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1171"
+    }
+  },
+  "CB-1172": {
+    "order_id_on_record": "ORD-10172",
+    "available_evidence": [
+      "transaction_ledger"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1172"
+    }
+  },
+  "CB-1173": {
+    "order_id_on_record": "ORD-10173",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1173",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1173"
+    }
+  },
+  "CB-1174": {
+    "order_id_on_record": "ORD-10174",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1174",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1174"
+    }
+  },
+  "CB-1175": {
+    "order_id_on_record": "ORD-10175",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1175",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1175",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1175",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1175"
+    }
+  },
+  "CB-1176": {
+    "order_id_on_record": "ORD-10176",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1176",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1176"
+    }
+  },
+  "CB-1177": {
+    "order_id_on_record": "ORD-10177",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1177",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1177"
+    }
+  },
+  "CB-1178": {
+    "order_id_on_record": "ORD-10178",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1178",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1178",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1178"
+    }
+  },
+  "CB-1179": {
+    "order_id_on_record": "ORD-10179",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1179",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1179"
+    }
+  },
+  "CB-1180": {
+    "order_id_on_record": "ORD-10180",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1180",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1180",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1180",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1180"
+    }
+  },
+  "CB-1181": {
+    "order_id_on_record": "ORD-10181",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1181",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1181",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1181"
+    }
+  },
+  "CB-1182": {
+    "order_id_on_record": "ORD-10182",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1182",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1182",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1182",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1182",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1182"
+    }
+  },
+  "CB-1183": {
+    "order_id_on_record": "ORD-10183",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1183",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1183",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1183"
+    }
+  },
+  "CB-1184": {
+    "order_id_on_record": "ORD-10184",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1184",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1184",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1184"
+    }
+  },
+  "CB-1185": {
+    "order_id_on_record": "ORD-10185",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1185",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1185",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1185"
+    }
+  },
+  "CB-1186": {
+    "order_id_on_record": "ORD-10186",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1186",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1186",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1186",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1186",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1186"
+    }
+  },
+  "CB-1187": {
+    "order_id_on_record": "ORD-10187",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1187",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1187",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1187",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1187"
+    }
+  },
+  "CB-1188": {
+    "order_id_on_record": "ORD-10188",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1188",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1188",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1188",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1188"
+    }
+  },
+  "CB-1189": {
+    "order_id_on_record": "ORD-10189",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1189",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1189",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1189",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1189"
+    }
+  },
+  "CB-1190": {
+    "order_id_on_record": "ORD-10190",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1190",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1190"
+    }
+  },
+  "CB-1191": {
+    "order_id_on_record": "ORD-10191",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1191",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1191",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1191",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1191"
+    }
+  },
+  "CB-1192": {
+    "order_id_on_record": "ORD-10192",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1192",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1192",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1192",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1192"
+    }
+  },
+  "CB-1193": {
+    "order_id_on_record": "ORD-10193",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1193",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1193",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1193",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1193"
+    }
+  },
+  "CB-1194": {
+    "order_id_on_record": "ORD-10194",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1194",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1194",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1194"
+    }
+  },
+  "CB-1195": {
+    "order_id_on_record": "ORD-10195",
+    "available_evidence": [
+      "transaction_ledger"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1195"
+    }
+  },
+  "CB-1196": {
+    "order_id_on_record": "ORD-10196",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1196",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1196"
+    }
+  },
+  "CB-1197": {
+    "order_id_on_record": "ORD-10197",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1197",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1197"
+    }
+  },
+  "CB-1198": {
+    "order_id_on_record": "ORD-10198",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1198",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1198",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1198"
+    }
+  },
+  "CB-1199": {
+    "order_id_on_record": "ORD-10199",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1199",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1199",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1199"
+    }
+  },
+  "CB-1200": {
+    "order_id_on_record": "ORD-X10200",
+    "available_evidence": [
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1200"
+    }
+  },
+  "CB-1201": {
+    "order_id_on_record": "ORD-10201",
+    "available_evidence": [
+      "cancellation_request_log",
+      "mandate_status",
+      "renewal_notice_sent"
+    ],
+    "evidence_payload": {
+      "cancellation_request_log": "synthetic_cancellation_request_log_blob_for_CB-1201",
+      "mandate_status": "synthetic_mandate_status_blob_for_CB-1201",
+      "renewal_notice_sent": "synthetic_renewal_notice_sent_blob_for_CB-1201"
+    }
+  },
+  "CB-1202": {
+    "order_id_on_record": "ORD-10202",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1202",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1202",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1202"
+    }
+  },
+  "CB-1203": {
+    "order_id_on_record": "ORD-10203",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1203",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1203",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1203",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1203"
+    }
+  },
+  "CB-1204": {
+    "order_id_on_record": "ORD-X10204",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1204",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1204",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1204"
+    }
+  },
+  "CB-1205": {
+    "order_id_on_record": "ORD-10205",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1205",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1205"
+    }
+  },
+  "CB-1206": {
+    "order_id_on_record": "ORD-10206",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1206",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1206",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1206"
+    }
+  },
+  "CB-1207": {
+    "order_id_on_record": "ORD-10207",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1207",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1207",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1207",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1207",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1207"
+    }
+  },
+  "CB-1208": {
+    "order_id_on_record": "ORD-10208",
+    "available_evidence": [
+      "avs_cvv_match",
+      "device_fingerprint",
+      "ip_geolocation",
+      "3ds_auth_log",
+      "prior_purchase_history"
+    ],
+    "evidence_payload": {
+      "avs_cvv_match": "synthetic_avs_cvv_match_blob_for_CB-1208",
+      "device_fingerprint": "synthetic_device_fingerprint_blob_for_CB-1208",
+      "ip_geolocation": "synthetic_ip_geolocation_blob_for_CB-1208",
+      "3ds_auth_log": "synthetic_3ds_auth_log_blob_for_CB-1208",
+      "prior_purchase_history": "synthetic_prior_purchase_history_blob_for_CB-1208"
+    }
+  },
+  "CB-1209": {
+    "order_id_on_record": "ORD-10209",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1209",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1209",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1209",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1209"
+    }
+  },
+  "CB-1210": {
+    "order_id_on_record": "ORD-10210",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1210",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1210",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1210"
+    }
+  },
+  "CB-1211": {
+    "order_id_on_record": "ORD-10211",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1211",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1211"
+    }
+  },
+  "CB-1212": {
+    "order_id_on_record": "ORD-10212",
+    "available_evidence": [
+      "product_listing_snapshot",
+      "delivery_photo",
+      "return_policy_ack",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "product_listing_snapshot": "synthetic_product_listing_snapshot_blob_for_CB-1212",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1212",
+      "return_policy_ack": "synthetic_return_policy_ack_blob_for_CB-1212",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1212"
+    }
+  },
+  "CB-1213": {
+    "order_id_on_record": "ORD-10213",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1213",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1213"
+    }
+  },
+  "CB-1214": {
+    "order_id_on_record": "ORD-X10214",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1214",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1214",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1214",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1214"
+    }
+  },
+  "CB-1215": {
+    "order_id_on_record": "ORD-10215",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1215",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1215",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1215",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1215"
+    }
+  },
+  "CB-1216": {
+    "order_id_on_record": "ORD-10216",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1216",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1216"
+    }
+  },
+  "CB-1217": {
+    "order_id_on_record": "ORD-10217",
+    "available_evidence": [
+      "courier_pod",
+      "tracking_log",
+      "delivery_photo",
+      "customer_delivery_confirmation"
+    ],
+    "evidence_payload": {
+      "courier_pod": "synthetic_courier_pod_blob_for_CB-1217",
+      "tracking_log": "synthetic_tracking_log_blob_for_CB-1217",
+      "delivery_photo": "synthetic_delivery_photo_blob_for_CB-1217",
+      "customer_delivery_confirmation": "synthetic_customer_delivery_confirmation_blob_for_CB-1217"
+    }
+  },
+  "CB-1218": {
+    "order_id_on_record": "ORD-10218",
+    "available_evidence": [
+      "transaction_ledger",
+      "idempotency_key_log"
+    ],
+    "evidence_payload": {
+      "transaction_ledger": "synthetic_transaction_ledger_blob_for_CB-1218",
+      "idempotency_key_log": "synthetic_idempotency_key_log_blob_for_CB-1218"
+    }
+  },
+  "CB-1219": {
+    "order_id_on_record": "ORD-10219",
+    "available_evidence": [
+      "refund_processing_log",
+      "return_receipt",
+      "support_ticket_thread"
+    ],
+    "evidence_payload": {
+      "refund_processing_log": "synthetic_refund_processing_log_blob_for_CB-1219",
+      "return_receipt": "synthetic_return_receipt_blob_for_CB-1219",
+      "support_ticket_thread": "synthetic_support_ticket_thread_blob_for_CB-1219"
+    }
+  }
+}

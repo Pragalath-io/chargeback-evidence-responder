@@ -1,0 +1,100 @@
+{
+  "per_class": {
+    "FRAUD": {
+      "precision": 0.838,
+      "recall": 1.0,
+      "f1": 0.912,
+      "support": 31
+    },
+    "NOT_AS_DESCRIBED": {
+      "precision": 1.0,
+      "recall": 0.828,
+      "f1": 0.906,
+      "support": 29
+    },
+    "NON_DELIVERY": {
+      "precision": 1.0,
+      "recall": 0.842,
+      "f1": 0.914,
+      "support": 38
+    },
+    "DUPLICATE": {
+      "precision": 1.0,
+      "recall": 0.83,
+      "f1": 0.907,
+      "support": 47
+    },
+    "SUBSCRIPTION_CANCEL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 40
+    },
+    "CREDIT_NOT_PROCESSED": {
+      "precision": 0.729,
+      "recall": 1.0,
+      "f1": 0.843,
+      "support": 35
+    }
+  },
+  "confusion_matrix": [
+    [
+      31,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      24,
+      0,
+      0,
+      0,
+      5
+    ],
+    [
+      6,
+      0,
+      32,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      39,
+      0,
+      8
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      40,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      35
+    ]
+  ],
+  "labels": [
+    "FRAUD",
+    "NOT_AS_DESCRIBED",
+    "NON_DELIVERY",
+    "DUPLICATE",
+    "SUBSCRIPTION_CANCEL",
+    "CREDIT_NOT_PROCESSED"
+  ],
+  "macro_precision": 0.928,
+  "macro_recall": 0.917
+}

@@ -1,0 +1,1982 @@
+[
+  {
+    "case_id": "CB-1000",
+    "order_id": "ORD-10000",
+    "merchant": "QuickCart",
+    "dispute_text": "Unauthorized charge on my statement, please investigate immediately, I did not buy anything.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 3580.2
+  },
+  {
+    "case_id": "CB-1001",
+    "order_id": "ORD-10001",
+    "merchant": "FreshBasket",
+    "dispute_text": "Still waiting for refund on a return that was picked up 10 days ago.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 1577.0
+  },
+  {
+    "case_id": "CB-1002",
+    "order_id": "ORD-10002",
+    "merchant": "QuickCart",
+    "dispute_text": "I did not authorize this transaction, someone used my card without permission.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 3719.12
+  },
+  {
+    "case_id": "CB-1003",
+    "order_id": "ORD-10003",
+    "merchant": "FreshBasket",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 6465.94
+  },
+  {
+    "case_id": "CB-1004",
+    "order_id": "ORD-10004",
+    "merchant": "QuickCart",
+    "dispute_text": "I never received my order, it's been 3 weeks, where is my order?",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 10561.65
+  },
+  {
+    "case_id": "CB-1005",
+    "order_id": "ORD-10005",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "The product I received is completely different from photo shown, poor quality, wrong item.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 1801.49
+  },
+  {
+    "case_id": "CB-1006",
+    "order_id": "ORD-10006",
+    "merchant": "FreshBasket",
+    "dispute_text": "Item was never delivered, tracking shows nothing, no delivery attempted.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 4187.46
+  },
+  {
+    "case_id": "CB-1007",
+    "order_id": "ORD-10007",
+    "merchant": "FreshBasket",
+    "dispute_text": "I don't recognize this recurring charge at all, thought I cancelled months ago.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": "FRAUD",
+    "amount_inr": 2133.94
+  },
+  {
+    "case_id": "CB-1008",
+    "order_id": "ORD-10008",
+    "merchant": "FreshBasket",
+    "dispute_text": "Unauthorized charge on my statement, please investigate immediately, I did not buy anything.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 13315.14
+  },
+  {
+    "case_id": "CB-1009",
+    "order_id": "ORD-10009",
+    "merchant": "Nova Mart",
+    "dispute_text": "This is not what I ordered, the material is different from description.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 972.62
+  },
+  {
+    "case_id": "CB-1010",
+    "order_id": "ORD-10010",
+    "merchant": "QuickCart",
+    "dispute_text": "I never received my order, it's been 3 weeks, where is my order?",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 13036.31
+  },
+  {
+    "case_id": "CB-1011",
+    "order_id": "ORD-10011",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Two charges for one purchase, this is clearly a duplicate transaction.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 2690.02
+  },
+  {
+    "case_id": "CB-1012",
+    "order_id": "ORD-10012",
+    "merchant": "Nova Mart",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 9253.23
+  },
+  {
+    "case_id": "CB-1013",
+    "order_id": "ORD-10013",
+    "merchant": "QuickCart",
+    "dispute_text": "I returned this item and was promised a refund, still waiting for refund after 2 weeks.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 7094.23
+  },
+  {
+    "case_id": "CB-1014",
+    "order_id": "ORD-10014",
+    "merchant": "FreshBasket",
+    "dispute_text": "Still waiting for refund on a return that was picked up 10 days ago.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 3527.34
+  },
+  {
+    "case_id": "CB-1015",
+    "order_id": "ORD-10015",
+    "merchant": "Nova Mart",
+    "dispute_text": "This is fraud, I never made this purchase on Nova Mart.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 12133.17
+  },
+  {
+    "case_id": "CB-1016",
+    "order_id": "ORD-10016",
+    "merchant": "FreshBasket",
+    "dispute_text": "This is fraud, I never made this purchase on FreshBasket.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 13181.6
+  },
+  {
+    "case_id": "CB-1017",
+    "order_id": "ORD-10017",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 13303.84
+  },
+  {
+    "case_id": "CB-1018",
+    "order_id": "ORD-10018",
+    "merchant": "QuickCart",
+    "dispute_text": "Item arrived defective and damaged, not as described on the listing at all.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 3924.42
+  },
+  {
+    "case_id": "CB-1019",
+    "order_id": "ORD-10019",
+    "merchant": "FreshBasket",
+    "dispute_text": "Did not get the product, courier says delivered but I got nothing.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 6596.98
+  },
+  {
+    "case_id": "CB-1020",
+    "order_id": "ORD-10020",
+    "merchant": "QuickCart",
+    "dispute_text": "I never received my order, it's been 3 weeks, where is my order?",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 7789.04
+  },
+  {
+    "case_id": "CB-1021",
+    "order_id": "ORD-10021",
+    "merchant": "Nova Mart",
+    "dispute_text": "I never got this order and I don't even remember placing it, feels like fraud.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": "FRAUD",
+    "amount_inr": 2545.77
+  },
+  {
+    "case_id": "CB-1022",
+    "order_id": "ORD-10022",
+    "merchant": "FreshBasket",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 1232.86
+  },
+  {
+    "case_id": "CB-1023",
+    "order_id": "ORD-10023",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Two charges for one purchase, this is clearly a duplicate transaction.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 14573.85
+  },
+  {
+    "case_id": "CB-1024",
+    "order_id": "ORD-10024",
+    "merchant": "FreshBasket",
+    "dispute_text": "I did not authorize this transaction, someone used my card without permission.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 11336.9
+  },
+  {
+    "case_id": "CB-1025",
+    "order_id": "ORD-10025",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "I never received my order, it's been 3 weeks, where is my order?",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 6690.05
+  },
+  {
+    "case_id": "CB-1026",
+    "order_id": "ORD-10026",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Still waiting for refund on a return that was picked up 10 days ago.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 14585.76
+  },
+  {
+    "case_id": "CB-1027",
+    "order_id": "ORD-10027",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 12671.54
+  },
+  {
+    "case_id": "CB-1028",
+    "order_id": "ORD-10028",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "The product I received is completely different from photo shown, poor quality, wrong item.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 11507.91
+  },
+  {
+    "case_id": "CB-1029",
+    "order_id": "ORD-10029",
+    "merchant": "FreshBasket",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 5064.09
+  },
+  {
+    "case_id": "CB-1030",
+    "order_id": "ORD-10030",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Charged twice, got a refund for one but the other refund never came.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": "CREDIT_NOT_PROCESSED",
+    "amount_inr": 3818.95
+  },
+  {
+    "case_id": "CB-1031",
+    "order_id": "ORD-10031",
+    "merchant": "Nova Mart",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 11058.04
+  },
+  {
+    "case_id": "CB-1032",
+    "order_id": "ORD-10032",
+    "merchant": "QuickCart",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 9997.34
+  },
+  {
+    "case_id": "CB-1033",
+    "order_id": "ORD-10033",
+    "merchant": "FreshBasket",
+    "dispute_text": "Item arrived defective and damaged, not as described on the listing at all.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 13123.77
+  },
+  {
+    "case_id": "CB-1034",
+    "order_id": "ORD-10034",
+    "merchant": "QuickCart",
+    "dispute_text": "This is not what I ordered, the material is different from description.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 10779.35
+  },
+  {
+    "case_id": "CB-1035",
+    "order_id": "ORD-10035",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Still waiting for refund on a return that was picked up 10 days ago.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 6739.07
+  },
+  {
+    "case_id": "CB-1036",
+    "order_id": "ORD-10036",
+    "merchant": "QuickCart",
+    "dispute_text": "This is fraud, I never made this purchase on QuickCart.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 1240.18
+  },
+  {
+    "case_id": "CB-1037",
+    "order_id": "ORD-10037",
+    "merchant": "FreshBasket",
+    "dispute_text": "Product was damaged so I returned it, still no refund and no response.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": "CREDIT_NOT_PROCESSED",
+    "amount_inr": 3536.2
+  },
+  {
+    "case_id": "CB-1038",
+    "order_id": "ORD-10038",
+    "merchant": "QuickCart",
+    "dispute_text": "I never got this order and I don't even remember placing it, feels like fraud.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": "FRAUD",
+    "amount_inr": 1289.78
+  },
+  {
+    "case_id": "CB-1039",
+    "order_id": "ORD-10039",
+    "merchant": "Nova Mart",
+    "dispute_text": "Charged twice, got a refund for one but the other refund never came.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": "CREDIT_NOT_PROCESSED",
+    "amount_inr": 7857.09
+  },
+  {
+    "case_id": "CB-1040",
+    "order_id": "ORD-10040",
+    "merchant": "FreshBasket",
+    "dispute_text": "I was charged twice for the same order, please refund the duplicate charge.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 2243.98
+  },
+  {
+    "case_id": "CB-1041",
+    "order_id": "ORD-10041",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 3871.06
+  },
+  {
+    "case_id": "CB-1042",
+    "order_id": "ORD-10042",
+    "merchant": "Nova Mart",
+    "dispute_text": "I was charged twice for the same order, please refund the duplicate charge.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 1723.88
+  },
+  {
+    "case_id": "CB-1043",
+    "order_id": "ORD-10043",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 12997.4
+  },
+  {
+    "case_id": "CB-1044",
+    "order_id": "ORD-10044",
+    "merchant": "Nova Mart",
+    "dispute_text": "I never got this order and I don't even remember placing it, feels like fraud.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": "FRAUD",
+    "amount_inr": 6217.53
+  },
+  {
+    "case_id": "CB-1045",
+    "order_id": "ORD-10045",
+    "merchant": "QuickCart",
+    "dispute_text": "This is fraud, I never made this purchase on QuickCart.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 3095.07
+  },
+  {
+    "case_id": "CB-1046",
+    "order_id": "ORD-10046",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "I was charged twice for the same order, please refund the duplicate charge.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 7099.63
+  },
+  {
+    "case_id": "CB-1047",
+    "order_id": "ORD-10047",
+    "merchant": "FreshBasket",
+    "dispute_text": "My card was stolen and used for this order, I want a refund now.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 1738.26
+  },
+  {
+    "case_id": "CB-1048",
+    "order_id": "ORD-10048",
+    "merchant": "Nova Mart",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 13916.59
+  },
+  {
+    "case_id": "CB-1049",
+    "order_id": "ORD-10049",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Item arrived defective and damaged, not as described on the listing at all.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 7374.97
+  },
+  {
+    "case_id": "CB-1050",
+    "order_id": "ORD-10050",
+    "merchant": "UrbanThreads",
+    "dispute_text": "This is fraud, I never made this purchase on UrbanThreads.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 330.68
+  },
+  {
+    "case_id": "CB-1051",
+    "order_id": "ORD-10051",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 10538.9
+  },
+  {
+    "case_id": "CB-1052",
+    "order_id": "ORD-10052",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 2574.51
+  },
+  {
+    "case_id": "CB-1053",
+    "order_id": "ORD-10053",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "I did not authorize this transaction, someone used my card without permission.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 1139.33
+  },
+  {
+    "case_id": "CB-1054",
+    "order_id": "ORD-10054",
+    "merchant": "QuickCart",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 1135.13
+  },
+  {
+    "case_id": "CB-1055",
+    "order_id": "ORD-10055",
+    "merchant": "FreshBasket",
+    "dispute_text": "The product I received is completely different from photo shown, poor quality, wrong item.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 1298.02
+  },
+  {
+    "case_id": "CB-1056",
+    "order_id": "ORD-10056",
+    "merchant": "FreshBasket",
+    "dispute_text": "I was charged twice for the same order, please refund the duplicate charge.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 3918.37
+  },
+  {
+    "case_id": "CB-1057",
+    "order_id": "ORD-10057",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 9962.39
+  },
+  {
+    "case_id": "CB-1058",
+    "order_id": "ORD-10058",
+    "merchant": "QuickCart",
+    "dispute_text": "Item was never delivered, tracking shows nothing, no delivery attempted.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 10143.97
+  },
+  {
+    "case_id": "CB-1059",
+    "order_id": "ORD-10059",
+    "merchant": "QuickCart",
+    "dispute_text": "Item was never delivered, tracking shows nothing, no delivery attempted.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 10172.85
+  },
+  {
+    "case_id": "CB-1060",
+    "order_id": "ORD-10060",
+    "merchant": "Nova Mart",
+    "dispute_text": "I never received my order, it's been 3 weeks, where is my order?",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 7035.8
+  },
+  {
+    "case_id": "CB-1061",
+    "order_id": "ORD-10061",
+    "merchant": "FreshBasket",
+    "dispute_text": "I did not authorize this transaction, someone used my card without permission.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 3432.37
+  },
+  {
+    "case_id": "CB-1062",
+    "order_id": "ORD-10062",
+    "merchant": "QuickCart",
+    "dispute_text": "I never received my order, it's been 3 weeks, where is my order?",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 5731.05
+  },
+  {
+    "case_id": "CB-1063",
+    "order_id": "ORD-10063",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 9290.66
+  },
+  {
+    "case_id": "CB-1064",
+    "order_id": "ORD-10064",
+    "merchant": "Nova Mart",
+    "dispute_text": "Still waiting for refund on a return that was picked up 10 days ago.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 10116.59
+  },
+  {
+    "case_id": "CB-1065",
+    "order_id": "ORD-10065",
+    "merchant": "QuickCart",
+    "dispute_text": "I returned this item and was promised a refund, still waiting for refund after 2 weeks.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 4186.65
+  },
+  {
+    "case_id": "CB-1066",
+    "order_id": "ORD-10066",
+    "merchant": "QuickCart",
+    "dispute_text": "Still waiting for refund on a return that was picked up 10 days ago.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 4302.52
+  },
+  {
+    "case_id": "CB-1067",
+    "order_id": "ORD-10067",
+    "merchant": "QuickCart",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 10405.21
+  },
+  {
+    "case_id": "CB-1068",
+    "order_id": "ORD-10068",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Auto renewal charged me even though I unsubscribed weeks ago.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 13607.45
+  },
+  {
+    "case_id": "CB-1069",
+    "order_id": "ORD-10069",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "My card was stolen and used for this order, I want a refund now.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 947.08
+  },
+  {
+    "case_id": "CB-1070",
+    "order_id": "ORD-10070",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "This is not what I ordered, the material is different from description.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 2674.26
+  },
+  {
+    "case_id": "CB-1071",
+    "order_id": "ORD-10071",
+    "merchant": "FreshBasket",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 441.14
+  },
+  {
+    "case_id": "CB-1072",
+    "order_id": "ORD-10072",
+    "merchant": "FreshBasket",
+    "dispute_text": "Product was damaged so I returned it, still no refund and no response.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": "CREDIT_NOT_PROCESSED",
+    "amount_inr": 828.61
+  },
+  {
+    "case_id": "CB-1073",
+    "order_id": "ORD-10073",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 2172.45
+  },
+  {
+    "case_id": "CB-1074",
+    "order_id": "ORD-10074",
+    "merchant": "QuickCart",
+    "dispute_text": "Unauthorized charge on my statement, please investigate immediately, I did not buy anything.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 10325.38
+  },
+  {
+    "case_id": "CB-1075",
+    "order_id": "ORD-10075",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Did not get the product, courier says delivered but I got nothing.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 14614.4
+  },
+  {
+    "case_id": "CB-1076",
+    "order_id": "ORD-10076",
+    "merchant": "QuickCart",
+    "dispute_text": "The product I received is completely different from photo shown, poor quality, wrong item.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 13255.82
+  },
+  {
+    "case_id": "CB-1077",
+    "order_id": "ORD-10077",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Charged twice, got a refund for one but the other refund never came.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": "CREDIT_NOT_PROCESSED",
+    "amount_inr": 12091.86
+  },
+  {
+    "case_id": "CB-1078",
+    "order_id": "ORD-10078",
+    "merchant": "QuickCart",
+    "dispute_text": "Item arrived defective and damaged, not as described on the listing at all.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 11873.41
+  },
+  {
+    "case_id": "CB-1079",
+    "order_id": "ORD-10079",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I never got this order and I don't even remember placing it, feels like fraud.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": "FRAUD",
+    "amount_inr": 3568.78
+  },
+  {
+    "case_id": "CB-1080",
+    "order_id": "ORD-10080",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 12360.88
+  },
+  {
+    "case_id": "CB-1081",
+    "order_id": "ORD-10081",
+    "merchant": "QuickCart",
+    "dispute_text": "The product I received is completely different from photo shown, poor quality, wrong item.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 6156.45
+  },
+  {
+    "case_id": "CB-1082",
+    "order_id": "ORD-10082",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Unauthorized charge on my statement, please investigate immediately, I did not buy anything.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 9728.78
+  },
+  {
+    "case_id": "CB-1083",
+    "order_id": "ORD-10083",
+    "merchant": "Nova Mart",
+    "dispute_text": "Auto renewal charged me even though I unsubscribed weeks ago.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 1994.52
+  },
+  {
+    "case_id": "CB-1084",
+    "order_id": "ORD-10084",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "This is not what I ordered, the material is different from description.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 861.38
+  },
+  {
+    "case_id": "CB-1085",
+    "order_id": "ORD-10085",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Did not get the product, courier says delivered but I got nothing.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 6713.99
+  },
+  {
+    "case_id": "CB-1086",
+    "order_id": "ORD-10086",
+    "merchant": "FreshBasket",
+    "dispute_text": "My card was stolen and used for this order, I want a refund now.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 3093.16
+  },
+  {
+    "case_id": "CB-1087",
+    "order_id": "ORD-10087",
+    "merchant": "Nova Mart",
+    "dispute_text": "I don't recognize this recurring charge at all, thought I cancelled months ago.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": "FRAUD",
+    "amount_inr": 7941.83
+  },
+  {
+    "case_id": "CB-1088",
+    "order_id": "ORD-10088",
+    "merchant": "QuickCart",
+    "dispute_text": "Still waiting for refund on a return that was picked up 10 days ago.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 5653.06
+  },
+  {
+    "case_id": "CB-1089",
+    "order_id": "ORD-10089",
+    "merchant": "FreshBasket",
+    "dispute_text": "Charged twice, got a refund for one but the other refund never came.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": "CREDIT_NOT_PROCESSED",
+    "amount_inr": 4913.56
+  },
+  {
+    "case_id": "CB-1090",
+    "order_id": "ORD-10090",
+    "merchant": "FreshBasket",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 4845.48
+  },
+  {
+    "case_id": "CB-1091",
+    "order_id": "ORD-10091",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Two charges for one purchase, this is clearly a duplicate transaction.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 8448.86
+  },
+  {
+    "case_id": "CB-1092",
+    "order_id": "ORD-10092",
+    "merchant": "QuickCart",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 9347.07
+  },
+  {
+    "case_id": "CB-1093",
+    "order_id": "ORD-10093",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 4516.63
+  },
+  {
+    "case_id": "CB-1094",
+    "order_id": "ORD-10094",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 7134.33
+  },
+  {
+    "case_id": "CB-1095",
+    "order_id": "ORD-10095",
+    "merchant": "UrbanThreads",
+    "dispute_text": "This is not what I ordered, the material is different from description.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 11966.91
+  },
+  {
+    "case_id": "CB-1096",
+    "order_id": "ORD-10096",
+    "merchant": "Nova Mart",
+    "dispute_text": "I returned this item and was promised a refund, still waiting for refund after 2 weeks.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 4470.66
+  },
+  {
+    "case_id": "CB-1097",
+    "order_id": "ORD-10097",
+    "merchant": "Nova Mart",
+    "dispute_text": "Auto renewal charged me even though I unsubscribed weeks ago.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 12329.82
+  },
+  {
+    "case_id": "CB-1098",
+    "order_id": "ORD-10098",
+    "merchant": "QuickCart",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 12155.47
+  },
+  {
+    "case_id": "CB-1099",
+    "order_id": "ORD-10099",
+    "merchant": "UrbanThreads",
+    "dispute_text": "This is fraud, I never made this purchase on UrbanThreads.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 9284.73
+  },
+  {
+    "case_id": "CB-1100",
+    "order_id": "ORD-10100",
+    "merchant": "FreshBasket",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 3157.2
+  },
+  {
+    "case_id": "CB-1101",
+    "order_id": "ORD-10101",
+    "merchant": "QuickCart",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 2468.3
+  },
+  {
+    "case_id": "CB-1102",
+    "order_id": "ORD-10102",
+    "merchant": "QuickCart",
+    "dispute_text": "My card was stolen and used for this order, I want a refund now.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 2884.53
+  },
+  {
+    "case_id": "CB-1103",
+    "order_id": "ORD-10103",
+    "merchant": "Nova Mart",
+    "dispute_text": "Auto renewal charged me even though I unsubscribed weeks ago.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 8492.87
+  },
+  {
+    "case_id": "CB-1104",
+    "order_id": "ORD-10104",
+    "merchant": "QuickCart",
+    "dispute_text": "My card was stolen and used for this order, I want a refund now.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 12079.82
+  },
+  {
+    "case_id": "CB-1105",
+    "order_id": "ORD-10105",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 14264.58
+  },
+  {
+    "case_id": "CB-1106",
+    "order_id": "ORD-10106",
+    "merchant": "FreshBasket",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 6572.09
+  },
+  {
+    "case_id": "CB-1107",
+    "order_id": "ORD-10107",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I was charged twice for the same order, please refund the duplicate charge.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 6915.03
+  },
+  {
+    "case_id": "CB-1108",
+    "order_id": "ORD-10108",
+    "merchant": "FreshBasket",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 7422.58
+  },
+  {
+    "case_id": "CB-1109",
+    "order_id": "ORD-10109",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "I was charged twice for the same order, please refund the duplicate charge.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 3746.06
+  },
+  {
+    "case_id": "CB-1110",
+    "order_id": "ORD-10110",
+    "merchant": "QuickCart",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 2516.21
+  },
+  {
+    "case_id": "CB-1111",
+    "order_id": "ORD-10111",
+    "merchant": "QuickCart",
+    "dispute_text": "This is not what I ordered, the material is different from description.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 1243.16
+  },
+  {
+    "case_id": "CB-1112",
+    "order_id": "ORD-10112",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Auto renewal charged me even though I unsubscribed weeks ago.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 1214.31
+  },
+  {
+    "case_id": "CB-1113",
+    "order_id": "ORD-10113",
+    "merchant": "Nova Mart",
+    "dispute_text": "Two charges for one purchase, this is clearly a duplicate transaction.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 12892.96
+  },
+  {
+    "case_id": "CB-1114",
+    "order_id": "ORD-10114",
+    "merchant": "Nova Mart",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 14157.3
+  },
+  {
+    "case_id": "CB-1115",
+    "order_id": "ORD-10115",
+    "merchant": "FreshBasket",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 11287.48
+  },
+  {
+    "case_id": "CB-1116",
+    "order_id": "ORD-10116",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 3524.5
+  },
+  {
+    "case_id": "CB-1117",
+    "order_id": "ORD-10117",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "My card was stolen and used for this order, I want a refund now.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 10131.44
+  },
+  {
+    "case_id": "CB-1118",
+    "order_id": "ORD-10118",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I returned this item and was promised a refund, still waiting for refund after 2 weeks.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 13816.26
+  },
+  {
+    "case_id": "CB-1119",
+    "order_id": "ORD-10119",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 8999.82
+  },
+  {
+    "case_id": "CB-1120",
+    "order_id": "ORD-10120",
+    "merchant": "QuickCart",
+    "dispute_text": "My card was stolen and used for this order, I want a refund now.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 13041.71
+  },
+  {
+    "case_id": "CB-1121",
+    "order_id": "ORD-10121",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Item was never delivered, tracking shows nothing, no delivery attempted.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 3410.41
+  },
+  {
+    "case_id": "CB-1122",
+    "order_id": "ORD-10122",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 4007.39
+  },
+  {
+    "case_id": "CB-1123",
+    "order_id": "ORD-10123",
+    "merchant": "FreshBasket",
+    "dispute_text": "I never got this order and I don't even remember placing it, feels like fraud.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": "FRAUD",
+    "amount_inr": 1064.66
+  },
+  {
+    "case_id": "CB-1124",
+    "order_id": "ORD-10124",
+    "merchant": "Nova Mart",
+    "dispute_text": "This is not what I ordered, the material is different from description.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 11783.13
+  },
+  {
+    "case_id": "CB-1125",
+    "order_id": "ORD-10125",
+    "merchant": "QuickCart",
+    "dispute_text": "This is fraud, I never made this purchase on QuickCart.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 12635.66
+  },
+  {
+    "case_id": "CB-1126",
+    "order_id": "ORD-10126",
+    "merchant": "UrbanThreads",
+    "dispute_text": "The product I received is completely different from photo shown, poor quality, wrong item.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 10140.05
+  },
+  {
+    "case_id": "CB-1127",
+    "order_id": "ORD-10127",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Item arrived defective and damaged, not as described on the listing at all.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 11572.4
+  },
+  {
+    "case_id": "CB-1128",
+    "order_id": "ORD-10128",
+    "merchant": "Nova Mart",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 11732.54
+  },
+  {
+    "case_id": "CB-1129",
+    "order_id": "ORD-10129",
+    "merchant": "FreshBasket",
+    "dispute_text": "I never received my order, it's been 3 weeks, where is my order?",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 676.47
+  },
+  {
+    "case_id": "CB-1130",
+    "order_id": "ORD-10130",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 14138.62
+  },
+  {
+    "case_id": "CB-1131",
+    "order_id": "ORD-10131",
+    "merchant": "QuickCart",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 1796.95
+  },
+  {
+    "case_id": "CB-1132",
+    "order_id": "ORD-10132",
+    "merchant": "Nova Mart",
+    "dispute_text": "Still waiting for refund on a return that was picked up 10 days ago.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 12003.54
+  },
+  {
+    "case_id": "CB-1133",
+    "order_id": "ORD-10133",
+    "merchant": "FreshBasket",
+    "dispute_text": "Unauthorized charge on my statement, please investigate immediately, I did not buy anything.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 6596.16
+  },
+  {
+    "case_id": "CB-1134",
+    "order_id": "ORD-10134",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 484.99
+  },
+  {
+    "case_id": "CB-1135",
+    "order_id": "ORD-10135",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I was charged twice for the same order, please refund the duplicate charge.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 14422.58
+  },
+  {
+    "case_id": "CB-1136",
+    "order_id": "ORD-10136",
+    "merchant": "QuickCart",
+    "dispute_text": "Two charges for one purchase, this is clearly a duplicate transaction.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 6700.66
+  },
+  {
+    "case_id": "CB-1137",
+    "order_id": "ORD-10137",
+    "merchant": "FreshBasket",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 12179.53
+  },
+  {
+    "case_id": "CB-1138",
+    "order_id": "ORD-10138",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 12437.3
+  },
+  {
+    "case_id": "CB-1139",
+    "order_id": "ORD-10139",
+    "merchant": "Nova Mart",
+    "dispute_text": "I never received my order, it's been 3 weeks, where is my order?",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 4399.25
+  },
+  {
+    "case_id": "CB-1140",
+    "order_id": "ORD-10140",
+    "merchant": "FreshBasket",
+    "dispute_text": "Two charges for one purchase, this is clearly a duplicate transaction.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 10121.37
+  },
+  {
+    "case_id": "CB-1141",
+    "order_id": "ORD-10141",
+    "merchant": "QuickCart",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 7465.98
+  },
+  {
+    "case_id": "CB-1142",
+    "order_id": "ORD-10142",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Item was never delivered, tracking shows nothing, no delivery attempted.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 13239.7
+  },
+  {
+    "case_id": "CB-1143",
+    "order_id": "ORD-10143",
+    "merchant": "Nova Mart",
+    "dispute_text": "Did not get the product, courier says delivered but I got nothing.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 7893.42
+  },
+  {
+    "case_id": "CB-1144",
+    "order_id": "ORD-10144",
+    "merchant": "UrbanThreads",
+    "dispute_text": "This is not what I ordered, the material is different from description.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 7481.09
+  },
+  {
+    "case_id": "CB-1145",
+    "order_id": "ORD-10145",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 6887.17
+  },
+  {
+    "case_id": "CB-1146",
+    "order_id": "ORD-10146",
+    "merchant": "QuickCart",
+    "dispute_text": "Charged twice, got a refund for one but the other refund never came.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": "CREDIT_NOT_PROCESSED",
+    "amount_inr": 6243.7
+  },
+  {
+    "case_id": "CB-1147",
+    "order_id": "ORD-10147",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Still waiting for refund on a return that was picked up 10 days ago.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 7255.93
+  },
+  {
+    "case_id": "CB-1148",
+    "order_id": "ORD-10148",
+    "merchant": "FreshBasket",
+    "dispute_text": "Two charges for one purchase, this is clearly a duplicate transaction.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 5161.63
+  },
+  {
+    "case_id": "CB-1149",
+    "order_id": "ORD-10149",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Item was never delivered, tracking shows nothing, no delivery attempted.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 3687.91
+  },
+  {
+    "case_id": "CB-1150",
+    "order_id": "ORD-10150",
+    "merchant": "FreshBasket",
+    "dispute_text": "I never received my order, it's been 3 weeks, where is my order?",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 14276.9
+  },
+  {
+    "case_id": "CB-1151",
+    "order_id": "ORD-10151",
+    "merchant": "UrbanThreads",
+    "dispute_text": "The product I received is completely different from photo shown, poor quality, wrong item.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 4363.54
+  },
+  {
+    "case_id": "CB-1152",
+    "order_id": "ORD-10152",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 14712.51
+  },
+  {
+    "case_id": "CB-1153",
+    "order_id": "ORD-10153",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "I never received my order, it's been 3 weeks, where is my order?",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 2936.79
+  },
+  {
+    "case_id": "CB-1154",
+    "order_id": "ORD-10154",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Product was damaged so I returned it, still no refund and no response.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": "CREDIT_NOT_PROCESSED",
+    "amount_inr": 968.08
+  },
+  {
+    "case_id": "CB-1155",
+    "order_id": "ORD-10155",
+    "merchant": "QuickCart",
+    "dispute_text": "Charged twice, got a refund for one but the other refund never came.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": "CREDIT_NOT_PROCESSED",
+    "amount_inr": 9675.68
+  },
+  {
+    "case_id": "CB-1156",
+    "order_id": "ORD-10156",
+    "merchant": "FreshBasket",
+    "dispute_text": "I did not authorize this transaction, someone used my card without permission.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 4478.79
+  },
+  {
+    "case_id": "CB-1157",
+    "order_id": "ORD-10157",
+    "merchant": "Nova Mart",
+    "dispute_text": "I never received my order, it's been 3 weeks, where is my order?",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 4010.43
+  },
+  {
+    "case_id": "CB-1158",
+    "order_id": "ORD-10158",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I did not authorize this transaction, someone used my card without permission.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 7527.67
+  },
+  {
+    "case_id": "CB-1159",
+    "order_id": "ORD-10159",
+    "merchant": "QuickCart",
+    "dispute_text": "I returned this item and was promised a refund, still waiting for refund after 2 weeks.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 2492.2
+  },
+  {
+    "case_id": "CB-1160",
+    "order_id": "ORD-10160",
+    "merchant": "QuickCart",
+    "dispute_text": "I never received my order, it's been 3 weeks, where is my order?",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 2040.24
+  },
+  {
+    "case_id": "CB-1161",
+    "order_id": "ORD-10161",
+    "merchant": "FreshBasket",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 3616.6
+  },
+  {
+    "case_id": "CB-1162",
+    "order_id": "ORD-10162",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 12943.45
+  },
+  {
+    "case_id": "CB-1163",
+    "order_id": "ORD-10163",
+    "merchant": "FreshBasket",
+    "dispute_text": "Did not get the product, courier says delivered but I got nothing.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 1184.39
+  },
+  {
+    "case_id": "CB-1164",
+    "order_id": "ORD-10164",
+    "merchant": "QuickCart",
+    "dispute_text": "This is fraud, I never made this purchase on QuickCart.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 4189.3
+  },
+  {
+    "case_id": "CB-1165",
+    "order_id": "ORD-10165",
+    "merchant": "QuickCart",
+    "dispute_text": "Product was damaged so I returned it, still no refund and no response.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": "CREDIT_NOT_PROCESSED",
+    "amount_inr": 8413.29
+  },
+  {
+    "case_id": "CB-1166",
+    "order_id": "ORD-10166",
+    "merchant": "FreshBasket",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 7206.71
+  },
+  {
+    "case_id": "CB-1167",
+    "order_id": "ORD-10167",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Charged twice, got a refund for one but the other refund never came.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": "CREDIT_NOT_PROCESSED",
+    "amount_inr": 10632.92
+  },
+  {
+    "case_id": "CB-1168",
+    "order_id": "ORD-10168",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "I returned this item and was promised a refund, still waiting for refund after 2 weeks.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 11880.07
+  },
+  {
+    "case_id": "CB-1169",
+    "order_id": "ORD-10169",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I returned this item and was promised a refund, still waiting for refund after 2 weeks.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 1986.21
+  },
+  {
+    "case_id": "CB-1170",
+    "order_id": "ORD-10170",
+    "merchant": "QuickCart",
+    "dispute_text": "Item arrived defective and damaged, not as described on the listing at all.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 1348.72
+  },
+  {
+    "case_id": "CB-1171",
+    "order_id": "ORD-10171",
+    "merchant": "FreshBasket",
+    "dispute_text": "Did not get the product, courier says delivered but I got nothing.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 13840.53
+  },
+  {
+    "case_id": "CB-1172",
+    "order_id": "ORD-10172",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Two charges for one purchase, this is clearly a duplicate transaction.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 10585.09
+  },
+  {
+    "case_id": "CB-1173",
+    "order_id": "ORD-10173",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 6734.06
+  },
+  {
+    "case_id": "CB-1174",
+    "order_id": "ORD-10174",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Two charges for one purchase, this is clearly a duplicate transaction.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 9173.59
+  },
+  {
+    "case_id": "CB-1175",
+    "order_id": "ORD-10175",
+    "merchant": "FreshBasket",
+    "dispute_text": "Product was damaged so I returned it, still no refund and no response.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": "CREDIT_NOT_PROCESSED",
+    "amount_inr": 8929.71
+  },
+  {
+    "case_id": "CB-1176",
+    "order_id": "ORD-10176",
+    "merchant": "FreshBasket",
+    "dispute_text": "Charged twice, got a refund for one but the other refund never came.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": "CREDIT_NOT_PROCESSED",
+    "amount_inr": 890.41
+  },
+  {
+    "case_id": "CB-1177",
+    "order_id": "ORD-10177",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Two charges for one purchase, this is clearly a duplicate transaction.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 13765.27
+  },
+  {
+    "case_id": "CB-1178",
+    "order_id": "ORD-10178",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Auto renewal charged me even though I unsubscribed weeks ago.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 14544.11
+  },
+  {
+    "case_id": "CB-1179",
+    "order_id": "ORD-10179",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 10149.96
+  },
+  {
+    "case_id": "CB-1180",
+    "order_id": "ORD-10180",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Item was never delivered, tracking shows nothing, no delivery attempted.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 4535.8
+  },
+  {
+    "case_id": "CB-1181",
+    "order_id": "ORD-10181",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 1593.48
+  },
+  {
+    "case_id": "CB-1182",
+    "order_id": "ORD-10182",
+    "merchant": "FreshBasket",
+    "dispute_text": "My card was stolen and used for this order, I want a refund now.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 12425.43
+  },
+  {
+    "case_id": "CB-1183",
+    "order_id": "ORD-10183",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I don't recognize this recurring charge at all, thought I cancelled months ago.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": "FRAUD",
+    "amount_inr": 1095.8
+  },
+  {
+    "case_id": "CB-1184",
+    "order_id": "ORD-10184",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Auto renewal charged me even though I unsubscribed weeks ago.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 11470.86
+  },
+  {
+    "case_id": "CB-1185",
+    "order_id": "ORD-10185",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "I cancelled my subscription last month but I'm still being charged every month.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 6739.31
+  },
+  {
+    "case_id": "CB-1186",
+    "order_id": "ORD-10186",
+    "merchant": "FreshBasket",
+    "dispute_text": "I did not authorize this transaction, someone used my card without permission.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 12048.91
+  },
+  {
+    "case_id": "CB-1187",
+    "order_id": "ORD-10187",
+    "merchant": "Nova Mart",
+    "dispute_text": "Did not get the product, courier says delivered but I got nothing.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 8417.1
+  },
+  {
+    "case_id": "CB-1188",
+    "order_id": "ORD-10188",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I never got this order and I don't even remember placing it, feels like fraud.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": "FRAUD",
+    "amount_inr": 14220.79
+  },
+  {
+    "case_id": "CB-1189",
+    "order_id": "ORD-10189",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Item arrived defective and damaged, not as described on the listing at all.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 7779.42
+  },
+  {
+    "case_id": "CB-1190",
+    "order_id": "ORD-10190",
+    "merchant": "QuickCart",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 7013.76
+  },
+  {
+    "case_id": "CB-1191",
+    "order_id": "ORD-10191",
+    "merchant": "FreshBasket",
+    "dispute_text": "This is not what I ordered, the material is different from description.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 11269.5
+  },
+  {
+    "case_id": "CB-1192",
+    "order_id": "ORD-10192",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Unauthorized charge on my statement, please investigate immediately, I did not buy anything.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 5295.17
+  },
+  {
+    "case_id": "CB-1193",
+    "order_id": "ORD-10193",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "I never received my order, it's been 3 weeks, where is my order?",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 10971.95
+  },
+  {
+    "case_id": "CB-1194",
+    "order_id": "ORD-10194",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Cancelled but charged again, this recurring payment needs to stop.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 13018.33
+  },
+  {
+    "case_id": "CB-1195",
+    "order_id": "ORD-10195",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 8412.19
+  },
+  {
+    "case_id": "CB-1196",
+    "order_id": "ORD-10196",
+    "merchant": "QuickCart",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 14716.39
+  },
+  {
+    "case_id": "CB-1197",
+    "order_id": "ORD-10197",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I was charged twice for the same order, please refund the duplicate charge.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 940.62
+  },
+  {
+    "case_id": "CB-1198",
+    "order_id": "ORD-10198",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 14828.69
+  },
+  {
+    "case_id": "CB-1199",
+    "order_id": "ORD-10199",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I returned this item and was promised a refund, still waiting for refund after 2 weeks.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 14481.92
+  },
+  {
+    "case_id": "CB-1200",
+    "order_id": "ORD-10200",
+    "merchant": "Nova Mart",
+    "dispute_text": "Auto renewal charged me even though I unsubscribed weeks ago.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 13149.6
+  },
+  {
+    "case_id": "CB-1201",
+    "order_id": "ORD-10201",
+    "merchant": "Nova Mart",
+    "dispute_text": "Auto renewal charged me even though I unsubscribed weeks ago.",
+    "true_reason_code": "SUBSCRIPTION_CANCEL",
+    "confusable_with": null,
+    "amount_inr": 10918.92
+  },
+  {
+    "case_id": "CB-1202",
+    "order_id": "ORD-10202",
+    "merchant": "Nova Mart",
+    "dispute_text": "I returned this item and was promised a refund, still waiting for refund after 2 weeks.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 7200.51
+  },
+  {
+    "case_id": "CB-1203",
+    "order_id": "ORD-10203",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Did not get the product, courier says delivered but I got nothing.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 9851.6
+  },
+  {
+    "case_id": "CB-1204",
+    "order_id": "ORD-10204",
+    "merchant": "UrbanThreads",
+    "dispute_text": "Still waiting for refund on a return that was picked up 10 days ago.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 14324.85
+  },
+  {
+    "case_id": "CB-1205",
+    "order_id": "ORD-10205",
+    "merchant": "Nova Mart",
+    "dispute_text": "Two charges for one purchase, this is clearly a duplicate transaction.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 9375.65
+  },
+  {
+    "case_id": "CB-1206",
+    "order_id": "ORD-10206",
+    "merchant": "QuickCart",
+    "dispute_text": "Refund not received even though return was accepted by the merchant.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 11276.47
+  },
+  {
+    "case_id": "CB-1207",
+    "order_id": "ORD-10207",
+    "merchant": "UrbanThreads",
+    "dispute_text": "I did not authorize this transaction, someone used my card without permission.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 2744.56
+  },
+  {
+    "case_id": "CB-1208",
+    "order_id": "ORD-10208",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "I did not authorize this transaction, someone used my card without permission.",
+    "true_reason_code": "FRAUD",
+    "confusable_with": null,
+    "amount_inr": 12002.31
+  },
+  {
+    "case_id": "CB-1209",
+    "order_id": "ORD-10209",
+    "merchant": "QuickCart",
+    "dispute_text": "Item was never delivered, tracking shows nothing, no delivery attempted.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 3888.7
+  },
+  {
+    "case_id": "CB-1210",
+    "order_id": "ORD-10210",
+    "merchant": "QuickCart",
+    "dispute_text": "I returned this item and was promised a refund, still waiting for refund after 2 weeks.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 2872.52
+  },
+  {
+    "case_id": "CB-1211",
+    "order_id": "ORD-10211",
+    "merchant": "QuickCart",
+    "dispute_text": "Two charges for one purchase, this is clearly a duplicate transaction.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 7614.71
+  },
+  {
+    "case_id": "CB-1212",
+    "order_id": "ORD-10212",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Item arrived defective and damaged, not as described on the listing at all.",
+    "true_reason_code": "NOT_AS_DESCRIBED",
+    "confusable_with": null,
+    "amount_inr": 7054.69
+  },
+  {
+    "case_id": "CB-1213",
+    "order_id": "ORD-10213",
+    "merchant": "FreshBasket",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 2621.24
+  },
+  {
+    "case_id": "CB-1214",
+    "order_id": "ORD-10214",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Did not get the product, courier says delivered but I got nothing.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 9691.4
+  },
+  {
+    "case_id": "CB-1215",
+    "order_id": "ORD-10215",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Item was never delivered, tracking shows nothing, no delivery attempted.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 3227.49
+  },
+  {
+    "case_id": "CB-1216",
+    "order_id": "ORD-10216",
+    "merchant": "QuickCart",
+    "dispute_text": "I was charged twice for the same order, please refund the duplicate charge.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 5905.06
+  },
+  {
+    "case_id": "CB-1217",
+    "order_id": "ORD-10217",
+    "merchant": "StreamFlix Lite",
+    "dispute_text": "Did not get the product, courier says delivered but I got nothing.",
+    "true_reason_code": "NON_DELIVERY",
+    "confusable_with": null,
+    "amount_inr": 621.51
+  },
+  {
+    "case_id": "CB-1218",
+    "order_id": "ORD-10218",
+    "merchant": "Nova Mart",
+    "dispute_text": "Billed again for an order I already paid for, double charge on my card.",
+    "true_reason_code": "DUPLICATE",
+    "confusable_with": null,
+    "amount_inr": 8618.16
+  },
+  {
+    "case_id": "CB-1219",
+    "order_id": "ORD-10219",
+    "merchant": "FreshBasket",
+    "dispute_text": "I returned this item and was promised a refund, still waiting for refund after 2 weeks.",
+    "true_reason_code": "CREDIT_NOT_PROCESSED",
+    "confusable_with": null,
+    "amount_inr": 11253.03
+  }
+]

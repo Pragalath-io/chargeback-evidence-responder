@@ -1,0 +1,16 @@
+{
+  "total_cases": 220,
+  "drafted": 164,
+  "escalated": 56,
+  "escalation_breakdown": {
+    "DRAFTED": 164,
+    "ESCALATED_LOW_CONFIDENCE": 16,
+    "ESCALATED_INCOMPLETE_EVIDENCE": 32,
+    "ESCALATED_LINKAGE_FAILURE": 8
+  },
+  "false_positive_drafts": 0,
+  "correct_drafts": 164,
+  "false_positive_rate_of_drafts": 0.0,
+  "estimated_ops_cost_minutes": 224,
+  "note": "estimated_ops_cost_minutes assumes a false-positive draft costs 12 analyst-minutes to catch and redo, and a clean escalation costs 4 minutes to review manually. Calibrate these against real ops data before trusting the absolute number -- the point is the tradeoff shape, not the exact figure."
+}
